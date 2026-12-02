@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">Vietnamese Phoneme ASR</string>
+    <string name="ready_to_record">Ready to record.</string>
+    <string name="record_button">Record 5 seconds</string>
+    <string name="result_placeholder">Phoneme tokens will appear here.</string>
+    <string name="recording">Recording...</string>
+    <string name="running_model">Running model...</string>
+    <string name="finished">Finished.</string>
+    <string name="permission_denied">Microphone permission was denied.</string>
+    <string name="no_phonemes">(No phoneme tokens detected)</string>
+    <string name="error_message">Error: %1$s</string>
+    <string name="unknown_error">Unknown error</string>
+</resources>
